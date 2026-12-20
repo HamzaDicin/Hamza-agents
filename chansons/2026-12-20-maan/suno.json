@@ -1,0 +1,19 @@
+{
+  "title": "Maan",
+  "date": "2026-12-20",
+  "mode": "custom",
+  "model": "v6-mini",
+  "style": "zouk love, kizomba groove, slow sensual, smooth bass, soft synth pads, nylon guitar licks, light percussion, romantic intimate male vocals, 86 BPM, French vocals, French lyrics",
+  "negative_style": null,
+  "negative_style_note": "rejected by Free plan (feature_not_on_plan), resent without it",
+  "vocal_gender": "male",
+  "idempotency_key": "chanson-2026-12-20-maan-b",
+  "clips": [
+    {"version": 1, "id": "2e1e914b-0104-49a4-9729-47f83fb20eb5", "song_url": "https://suno.com/song/2e1e914b-0104-49a4-9729-47f83fb20eb5", "status": "streaming"},
+    {"version": 2, "id": "b2b39f06-9a42-4090-b9c1-98045f07f885", "song_url": "https://suno.com/song/b2b39f06-9a42-4090-b9c1-98045f07f885", "status": "streaming"}
+  ],
+  "credits_before": 50,
+  "credits_after": 40,
+  "credits_used": 10,
+  "plan": "Free (non-commercial)"
+}
