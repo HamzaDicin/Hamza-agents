@@ -22,3 +22,7 @@ livrables/**/3d/*.mtl
 livrables/**/3d/*.zip
 livrables/**/3d/rendus/*.png
 livrables/**/3d_variantes/
+chansons/*/video/*.mp4
+chansons/*/video/*.mp3
+chansons/*/video/_chunks/
+chansons/*/video/preview/
